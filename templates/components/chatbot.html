@@ -14,7 +14,7 @@
                 <i class="fas fa-robot text-xl"></i>
             </div>
             <div>
-                <h3 class="font-bold">ShopiBot</h3>
+                <h3 class="font-bold">EMABot</h3>
                 <p class="text-[10px] opacity-90 inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-green-400"></span> Asisten Aktif</p>
             </div>
         </div>
@@ -62,7 +62,7 @@ function chatbot() {
         open: false,
         userInput: '',
         messages: [
-            { type: 'bot', text: 'Teeett... Bip! Halo, Saya ShopiBot 🤖.<br><br>Ada yang bisa saya bantu terkait fitur platform E-Commerce Shopiviy hari ini?' }
+            { type: 'bot', text: 'Teeett... Bip! Halo, Saya EMABot 🤖.<br><br>Ada yang bisa saya bantu terkait belanja sparepart di EMA Garage hari ini?' }
         ],
         sendMessage() {
             if (this.userInput.trim() === '') return;
@@ -75,20 +75,20 @@ function chatbot() {
         },
         generateReply(text) {
             const t = text.toLowerCase();
-            let reply = "Maaf, ShopiBot masih belajar 😅. Coba tanyakan tentang **resi, cara buka toko seller, metode bayar (COD/QRIS), ongkir, atau apa itu shopiviy**!";
+            let reply = "Maaf, EMABot masih belajar 😅. Coba tanyakan tentang **resi, cara buka bengkel/toko seller, metode bayar, ongkir, atau apa itu ema garage**!";
             
-            if (t.includes('apa itu') || t.includes('shopiviy') || t.includes('siapa')) {
-                reply = "<b>Shopiviy</b> adalah platform E-Commerce pintar berbasis Django masa kini! Kamu dapat berbelanja produk eksklusif atau menjadi penjual dengan *Seller Dashboard* yang super responsif.";
+            if (t.includes('apa itu') || t.includes('ema garage') || t.includes('siapa') || t.includes('ema')) {
+                reply = "<b>EMA Garage</b> adalah platform E-Commerce spesialis sparepart dan aksesoris kendaraan otomotif terpercaya!";
             } else if (t.includes('resi') || t.includes('lacak') || t.includes('pengiriman')) {
                 reply = "Untuk mengecek resi pengiriman, kamu cukup ke menu <b>Profil</b> > <b>Pesanan Saya</b>, dan klik Detail Invoice. Resi dari kurir seller akan tertera di sana!";
             } else if (t.includes('bayar') || t.includes('metode') || t.includes('cod') || t.includes('qris')) {
-                reply = "Shopiviy sangat modern! Kami mendukung <b>QRIS</b> (Scan dengan e-wallet) dan <b>COD</b> (Bayar tunai di tempat saat barang terima dari kurir).";
+                reply = "EMA Garage sangat modern! Kami mendukung <b>QRIS</b> (Scan dengan e-wallet) dan <b>COD</b> (Bayar tunai di tempat saat barang terima dari kurir).";
             } else if (t.includes('ongkir') || t.includes('ongkos') || t.includes('gratis')) {
                 reply = "Asyik banget! Saat ini kami mensubsidi <b>Gratis Ongkir</b> ke seluruh rute. Jadi biayanya otomatis Rp 0 saat sistem mencetak invoice Checkoutmu.";
             } else if (t.includes('toko') || t.includes('jual') || t.includes('seller')) {
                 reply = "Tertarik jualan? Gampang! Kapanpun saat Register akun baru, pilih rolenya sebagai <b>Penjual</b>. Kamu akan disuguhkan <i>Seller Dashboard</i> canggih untuk upload produk!";
             } else if (t.includes('halo') || t.includes('hai') || t.includes('pagi') || t.includes('sore') || t.includes('malam') || t.includes('ping')) {
-                reply = "Hai juga kak! Selamat datang di Shopiviy. Beli banyak untung banyak, mau belanja apa kita hari ini?";
+                reply = "Hai juga kak! Selamat datang di EMA Garage. Beli banyak untung banyak, mau cari sparepart apa kita hari ini?";
             } else if (t.includes('pass') || t.includes('kata sandi')) {
                 reply = "Kamu kelupaan password? Kalau kamu Penjual, kamu bisa ganti passwordmu melalui panel <b>Pengaturan</b> di Dashboard Seller kok.";
             }
